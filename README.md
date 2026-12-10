@@ -16,7 +16,7 @@
   <a href="https://github.com/zane-tv?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/languages-dark.svg"><img src="assets/languages-light.svg" width="49.3%" alt="Languages across public repositories: Rust 43%, TypeScript 32%, Java 14%, JavaScript 5%, Go 4%, Other 2%."></picture></a>
 </p>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/activity-dark.svg"><img src="assets/activity-light.svg" width="100%" alt="Contribution calendar: 472 contributions in the last year, 2 days in the current streak, 11 days in the longest streak."></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/activity-dark.svg"><img src="assets/activity-light.svg" width="100%" alt="Contribution calendar: 472 contributions in the last year, 0 days in the current streak, 11 days in the longest streak."></picture>
 
 Lately: a local-first OCR and translation extension that runs on WebGPU, agent skills for motion-graphics videos in [holdframe](https://github.com/zane-tv/holdframe), and more interactive TikTok Live stages.
 
