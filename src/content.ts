@@ -83,16 +83,3 @@ export const featured: readonly Project[] = [
     stack: "Claude Code · Codex · OpenCode",
   },
 ];
-
-export const support = {
-  title: "Support / Ủng hộ",
-  message:
-    "Everything here is free and open source. If something saved you an afternoon, a small tip keeps the next experiment going.",
-  messageVi: "Quét mã bằng app ngân hàng, MoMo hoặc ZaloPay. Cảm ơn!",
-  bank: { name: "Techcombank", bin: "970407" },
-  /**
-   * VietQR card exported from the Techcombank app, embedded unchanged. The
-   * account number printed beside it is decoded from this image at build time.
-   */
-  qrImage: "images/vietqr.png",
-} as const;

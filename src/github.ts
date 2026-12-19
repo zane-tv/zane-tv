@@ -24,8 +24,6 @@ export type ProfileData = {
   newRepos: number;
   /** Bytes per language across those repositories, largest first. */
   languages: { name: string; bytes: number }[];
-  /** True once the GitHub Sponsors profile is approved and public. */
-  sponsorsPublic: boolean;
 };
 
 const LEVELS: Record<string, number> = {
@@ -39,7 +37,6 @@ const LEVELS: Record<string, number> = {
 type GraphQLResponse = {
   data?: {
     user: {
-      sponsorsListing: { isPublic: boolean } | null;
       followers: { totalCount: number };
       repositories: {
         totalCount: number;
@@ -68,7 +65,6 @@ type GraphQLResponse = {
 
 const QUERY = `query($login: String!) {
   user(login: $login) {
-    sponsorsListing { isPublic }
     followers { totalCount }
     repositories(first: 100, ownerAffiliations: OWNER, privacy: PUBLIC, isFork: false) {
       totalCount
@@ -137,6 +133,5 @@ export async function fetchProfile(login: string, token: string): Promise<Profil
     pullRequests: c.totalPullRequestContributions,
     newRepos: c.totalRepositoryContributions,
     languages: [...bytes].map(([name, size]) => ({ name, bytes: size })).sort((a, b) => b.bytes - a.bytes),
-    sponsorsPublic: user.sponsorsListing?.isPublic === true,
   };
 }
