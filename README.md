@@ -12,7 +12,7 @@
 </p>
 
 <p>
-  <a href="https://github.com/zane-tv?tab=repositories&sort=stargazers"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg"><img src="assets/stats-light.svg" width="49.3%" alt="GitHub by the numbers: 306 stars, 364 forks, 47 followers, 407 commits in the last year, 46 PRs in the last year, 47 new repos in the last year."></picture></a>
+  <a href="https://github.com/zane-tv?tab=repositories&sort=stargazers"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg"><img src="assets/stats-light.svg" width="49.3%" alt="GitHub by the numbers: 306 stars, 364 forks, 48 followers, 407 commits in the last year, 46 PRs in the last year, 47 new repos in the last year."></picture></a>
   <a href="https://github.com/zane-tv?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/languages-dark.svg"><img src="assets/languages-light.svg" width="49.3%" alt="Languages across public repositories: Rust 46%, TypeScript 30%, Java 13%, JavaScript 5%, Go 4%, Other 2%."></picture></a>
 </p>
 
